@@ -18,7 +18,7 @@
 <meta name="twitter:image" content="https://junaid1858.github.io/assets/og-share-v2.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&family=Anek+Bangla:wght@800&display=swap">
 <style>
 /* Layout concept: AI builds lead. A short hero with a portrait, a row of proof numbers, then one large feature block per product, a brief about, and a request form. */
 :root{
@@ -282,6 +282,26 @@ footer a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--or
   .path li{grid-template-columns:1fr;gap:4px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+.bn{font-family:"Anek Bangla",var(--display);font-weight:800;letter-spacing:0}
+.build .acts{margin:14px 0 0}
+button.btn{font:inherit;font-family:var(--display);font-weight:700;font-size:16px}
+.inv{width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border:1px solid var(--line);border-radius:24px;background:var(--panel);color:var(--text);padding:0;overflow:auto}
+.inv::backdrop{background:rgba(3,16,11,.78);backdrop-filter:blur(3px)}
+.inv form,.inv-done{padding:26px 24px 24px;position:relative;display:grid;gap:14px}
+.inv h3{font-size:28px}
+.inv-k{color:var(--orange)}
+.inv-sub{margin:0;color:var(--muted)}
+.inv label{display:grid;gap:6px;font-weight:500;font-size:15px}
+.inv input,.inv textarea{font:inherit;font-size:16px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;width:100%}
+.inv input:focus,.inv textarea:focus{outline:2px solid var(--cyan);outline-offset:1px;border-color:transparent}
+.inv input[aria-invalid=true]{border-color:var(--orange)}
+.inv small{color:var(--muted);font-size:13px;line-height:1.45}
+.inv .opt{color:var(--muted);font-weight:400}
+.inv-hp{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
+.inv-err{margin:0;color:var(--orange);font-size:14px}
+.inv-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.inv-x{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--text);font-size:24px;line-height:1;cursor:pointer}
+@media (max-width:480px){.inv{width:100vw;max-width:100vw;margin:auto 0 0;border-radius:24px 24px 0 0;max-height:92dvh}.inv-acts .btn{flex:1;justify-content:center}}
 </style>
 </head>
 <body>
@@ -318,6 +338,7 @@ footer a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--or
         <a href="#askbla">AskBLA <b>→</b></a>
         <a href="#outsyt">OUTSYT <b>→</b></a>
         <a href="#embarkyt">Embarkyt <b>→</b></a>
+        <a href="#khujo">Khujo <b>→</b></a>
         <a href="#competencies">My Expertise <b>→</b></a>
         <a href="#about">About Me <b>→</b></a>
         <a href="https://www.linkedin.com/in/junaid-ahmed1858/" target="_blank" rel="noopener">LinkedIn <b>→</b></a>
@@ -427,6 +448,36 @@ footer a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--or
                 <li>Day 90 review (+ probation confirmation) and handover to the Career stage</li>
               </ul></div>
             <div><h4>Where it stands</h4><p>The process design is complete, and the system mockup is being tested. Platform development and integrations come next. Embarkyt and OUTSYT work as one suite across the employee lifecycle, from a joiner's first welcome to every next chapter.</p></div>
+          </div>
+        </details>
+      </article>
+
+      <article class="build flip" id="khujo">
+        <div class="media">
+          <video controls playsinline preload="metadata" poster="assets/khujo-poster.jpg" aria-label="Khujo demo video, 47 seconds">
+            <source src="assets/khujo-demo.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div>
+          <span class="tag dev mono"><i></i>In development</span>
+          <h3><span class="bn">খুজো!</span> (Khujo!)</h3>
+          <p class="what">AI talent pipeline for any role</p>
+          <p>Every new role starts with the same hunt: who's out there, and who's worth a call? We know there’s LinkedIn Recruiter for that, but how many of us can afford about $2,000 (Lite) or $12,000 (Corporate) per seat a year?</p>
+          <p><span class="bn">খুজো!</span> (Khujo!) (Bengali for "search") turns a job description into a ranked talent pipeline. You can also conduct manual searches based on filters and boolean strings without a job description as well.</p>
+          <ul>
+            <li>Upload a JD and the search fields fill themselves: titles, skills, location or fill in the search criteria fields yourself</li>
+            <li>AI searches publicly listed profiles and scores each one it finds, with a one-line reason</li>
+            <li>The right people move into a pipeline for that position, from Shortlisted to Hired</li>
+          </ul>
+          <span class="stage mono">Search, AI scoring and pipeline are live; invites for HR peers next</span>
+          <p class="acts"><button type="button" class="btn primary" id="khujo-invite-open" data-goatcounter-click="khujo-invite-open" data-goatcounter-title="Khujo: Ask for an invite (opened)">Ask for an invite</button></p>
+        </div>
+        <details class="how">
+          <summary class="mono">Why I built it, and how it works</summary>
+          <div class="howg">
+            <div><h4>The problem I lived with</h4><p>Every time I thought about building a talent pipeline through recruiter searches, I got stuck on the cost of a LinkedIn Recruiter licence. It's the best option out there, but not one an individual or a small company can easily afford.</p><p>So I built the next best thing at no cost, drawing on my own experience of using LinkedIn Recruiter. And then there was <span class="bn">খুজো!</span> (Khujo!)</p></div>
+            <div><h4>How it works</h4><p>Khujo finds public LinkedIn profiles through search engines. It never logs into or scrapes LinkedIn. AI reads the JD or my search inputs and scores each person on fit, and I can ask for a deeper review of the people I pick. Refresh finds new people without repeating old searches.</p></div>
+            <div><h4>Where it stands</h4><p>Built for my own use and a few invited HR peers, not for sale. Search setup, AI-scored results and the pipeline are live, and invites with private pipelines for each user come next.</p></div>
           </div>
         </details>
       </article>
@@ -588,6 +639,27 @@ footer a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--or
   </section>
 </main>
 
+<dialog id="khujo-invite" class="inv" aria-labelledby="inv-h">
+  <form id="inv-form" novalidate>
+    <button type="button" class="inv-x" aria-label="Close" data-close>&times;</button>
+    <span class="mono inv-k">Khujo · invite-only</span>
+    <h3 id="inv-h">Ask for an invite</h3>
+    <p class="inv-sub">Tell me a little about you. I'll email you once your invite is ready.</p>
+    <label>Your name<input name="Name" autocomplete="name" required maxlength="120"></label>
+    <label>Email to invite<input name="Email to invite" type="email" autocomplete="email" required maxlength="160"><small>Use the Google or work email you'll sign in with. Khujo only lets in the exact email that's invited.</small></label>
+    <label>Role and company<input name="Role and company" autocomplete="organization-title" required maxlength="160"></label>
+    <label><span>What you'd use it for <span class="opt">(optional)</span></span><textarea name="What I'd use it for" rows="3" maxlength="1000"></textarea></label>
+    <input type="text" name="_honey" class="inv-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="inv-err" role="alert" hidden></p>
+    <div class="inv-acts"><button type="submit" class="btn primary" id="inv-send">Send request</button><button type="button" class="btn ghost" data-close>Cancel</button></div>
+  </form>
+  <div class="inv-done" hidden>
+    <span class="mono inv-k">Request sent</span>
+    <h3>Thanks! 😊</h3>
+    <p class="inv-sub">Your request is with me. I'll email your invite to <b id="inv-to"></b> once it's ready.</p>
+    <div class="inv-acts"><button type="button" class="btn ghost" data-close>Close</button></div>
+  </div>
+</dialog>
 <footer>
   <div class="wrap">
     <div>© <span id="yr">2026</span> Junaid Ahmed · Dhaka, Bangladesh</div>
@@ -604,7 +676,7 @@ document.getElementById('yr').textContent = new Date().getFullYear();
 </script>
 <script>
 function gc(p,ti){try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:p,title:ti,event:true});}catch(e){}}
-document.querySelectorAll('video').forEach(function(v){var done=false;v.addEventListener('play',function(){if(done)return;done=true;var n=/outsyt/.test(v.poster)?'outsyt':/embarkyt/.test(v.poster)?'embarkyt':'askbla';gc('video-play-'+n,'Video played: '+({outsyt:'OUTSYT',embarkyt:'EMBARKYT',askbla:'AskBLA'})[n]);});});
+document.querySelectorAll('video').forEach(function(v){var done=false;v.addEventListener('play',function(){if(done)return;done=true;var n=/outsyt/.test(v.poster)?'outsyt':/embarkyt/.test(v.poster)?'embarkyt':/khujo/.test(v.poster)?'khujo':'askbla';gc('video-play-'+n,'Video played: '+({outsyt:'OUTSYT',embarkyt:'EMBARKYT',khujo:'Khujo',askbla:'AskBLA'})[n]);});});
 </script>
 <script>
 /* Keep the panel you just opened in view when another one above it closes */
@@ -619,5 +691,32 @@ document.querySelectorAll('details.dom, details.fold').forEach(function(d){
 });
 </script>
 <script data-goatcounter="https://junaidahmed.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+/* Khujo invite request: pop-up form, emailed to Junaid via FormSubmit (free, no account) */
+(function(){
+  var d=document.getElementById('khujo-invite'),f=document.getElementById('inv-form'),done=d&&d.querySelector('.inv-done'),err=f&&f.querySelector('.inv-err'),send=document.getElementById('inv-send');
+  if(!d||!f)return;
+  var MAIL='junaid.1858@gmail.com',URL='https://formsubmit.co/ajax/'+MAIL;
+  function open(){f.hidden=false;done.hidden=true;err.hidden=true;if(d.showModal)d.showModal();else d.setAttribute('open','');setTimeout(function(){f.querySelector('input').focus()},50)}
+  function close(){if(d.close)d.close();else d.removeAttribute('open')}
+  document.getElementById('khujo-invite-open').addEventListener('click',open);
+  d.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',close)});
+  d.addEventListener('click',function(e){if(e.target===d)close()});
+  f.addEventListener('submit',function(e){
+    e.preventDefault();err.hidden=true;var bad=null;
+    f.querySelectorAll('input[required]').forEach(function(i){var ok=i.value.trim()&&(i.type!=='email'||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(i.value.trim()));i.setAttribute('aria-invalid',ok?'false':'true');if(!ok&&!bad)bad=i});
+    if(bad){err.textContent=bad.type==='email'?'Please enter a valid email address to invite.':'Please fill in your name, the email to invite, and your role and company.';err.hidden=false;bad.focus();return}
+    var data={};new FormData(f).forEach(function(v,k){data[k]=String(v).trim()});
+    if(data._honey){close();return}
+    data._subject='Khujo invite request: '+data['Name'];data._template='table';data._replyto=data['Email to invite'];data._captcha='false';
+    send.disabled=true;send.textContent='Sending…';
+    fetch(URL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){return r.json().catch(function(){return {}}).then(function(j){if(!r.ok||j.success===false||j.success==='false')throw new Error('fail');})})
+      .then(function(){gc('khujo-invite-sent','Khujo: invite request sent');document.getElementById('inv-to').textContent=data['Email to invite'];f.reset();f.hidden=true;done.hidden=false})
+      .catch(function(){var body='Name: '+data['Name']+'%0AEmail to invite: '+data['Email to invite']+'%0ARole and company: '+data['Role and company']+'%0AWhat I%27d use it for: '+(data["What I'd use it for"]||'');err.innerHTML='That didn\'t go through. Please try again, or <a href="mailto:'+MAIL+'?subject=Khujo%20invite%20request&body='+body+'">send it by email</a>.';err.hidden=false;gc('khujo-invite-error','Khujo: invite request failed')})
+      .then(function(){send.disabled=false;send.textContent='Send request'});
+  });
+})();
+</script>
 </body>
 </html>
