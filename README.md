@@ -25,6 +25,10 @@ It is a hand-built page (no template or site builder), hosted free on GitHub Pag
 | `assets/` | Photo, CV (PDF), demo videos and their poster images, and the image used when the link is shared |
 | `q_*.png`, `qa_*.png` | Screenshots from checking the layout on phone, tablet and laptop widths |
 
+## Change log
+
+- **8 Dec 2026:** Experience updated from 15+ to 17+ years everywhere: page intro, search and share descriptions, the share image (now `og-share-v3.jpg`, renamed so LinkedIn and WhatsApp pick up the new one) and the CV PDF.
+
 ## Updating the site
 
 - Always start from the latest version on GitHub, because other sessions may have changed it.
