@@ -62,9 +62,9 @@ Browser
 | `#top` | Hero | Portrait, headline, intro ("17+ years…"), CV download, quick-access links |
 | `#builds` | Reimagining HR with AI | One `<article class="build">` per product; alternate cards use `.flip` to mirror the layout |
 | `#askbla` | AskBLA card | Status: Live. Shows user numbers (91 users, 569 questions, 71% return), which are typed in by hand |
-| `#outsyt` | OUTSYT card | Status: Live demo |
+| `#outsyt` | OUTSYT card | Status: Live |
 | `#embarkyt` | Embarkyt card | Status: In development (mockup stage). Name written "Embarkyt"; all caps only in the card heading |
-| `#khujo` | Khujo card | Status: Private testing. "Ask for an invite" opens the `<dialog>` form |
+| `#khujo` | Khujo card | Status: Live · Invite only. "Ask for an invite" opens the `<dialog>` form |
 | `#competencies` | Areas of Expertise | Three `<details name="comp">` domains (exclusive accordion). Wrapped in `<!--COMP-START-->` / `<!--COMP-END-->` markers |
 | `#voices` | What Leaders Say | Four recommendations in a collapsible fold. Wrapped in `<!--VOICES-START-->` / `<!--VOICES-END-->` markers |
 | `#about` | Career Snapshot | Short bio and career timeline |
@@ -183,6 +183,7 @@ There is no automated test suite, linter or CI. Before each release, check manua
 
 ## 12. Change log
 
+- **11 Dec 2026:** Product tags updated: OUTSYT "Live demo" → "Live"; Khujo "Private testing" → "Live · Invite only" (dot now cyan like the other live products).
 - **8 Dec 2026:** README expanded for code review: architecture, code map, scripts, integrations, security, QA, decisions and known issues. Khujo form's error fallback rebuilt with DOM methods and URL-encoding (it used to build HTML from visitor input via `innerHTML`); tested in a headless browser for both the success and failure paths. Old layout screenshots (`q_*.png`, `qa_*.png`) removed from the repo root; they remain in git history.
 - **8 Dec 2026:** Experience updated from 15+ to 17+ years everywhere: page intro, search and share descriptions, the share image (now `og-share-v3.jpg`, renamed so LinkedIn and WhatsApp pick up the new one) and the CV PDF.
 - **19 Nov 2026:** Khujo card added (4th product), with the "Ask for an invite" pop-up form.
